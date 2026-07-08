@@ -6,3 +6,22 @@ assign sum=a^b,
 	co=a&b;
 
 endmodule
+
+//testbench
+
+`timescale 1ns/1ps
+module tb;
+reg a,b;
+wire sum,co;
+
+ha dut(a,b,sum,co);
+
+initial begin
+{a,b}=$random;
+#5;
+end
+
+
+
+
+endmodule
